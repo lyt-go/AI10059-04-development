@@ -725,3 +725,10 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
   '操作人': '数据清理样例3',
   '操作时间': '2026-09-03'}]
 }
+
+# 交班分段领取演练口径：对话源管理工作台需要装载 450 条对话来源，
+# 与交班范围 450 件按序号一一对应（原号 HB20261208-0001..0450）。
+# 用确定性生成器替换前面的 3 条占位样例，保证全新数据库开箱即是 450 行。
+from app.handover_scenario import conversation_source_rows  # noqa: E402
+
+SEED_ROWS["conversation_source"] = conversation_source_rows()

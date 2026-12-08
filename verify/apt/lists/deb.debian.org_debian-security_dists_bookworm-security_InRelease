@@ -1,0 +1,335 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: Debian
+Label: Debian-Security
+Suite: oldstable-security
+Version: 12
+Codename: bookworm-security
+Date: Tue, 08 Dec 2026 17:05:39 UTC
+Valid-Until: Tue, 15 Dec 2026 17:05:39 UTC
+Acquire-By-Hash: yes
+Architectures: amd64 arm64 armhf i386 ppc64el
+Components: updates/main updates/contrib updates/non-free-firmware updates/non-free
+Description: Debian 12 - Security Updates
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-amd64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-amd64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-arm64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-arm64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-armhf
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-armhf.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-i386
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-i386.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-ppc64el
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-ppc64el.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-source
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-source.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-udeb-amd64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-udeb-amd64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-udeb-arm64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-udeb-arm64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-udeb-armhf
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-udeb-armhf.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-udeb-i386
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-udeb-i386.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/Contents-udeb-ppc64el
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 contrib/Contents-udeb-ppc64el.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/binary-all/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 contrib/binary-all/Packages.xz
+ 1e37805147e48db675d630be22bbc49c5cfa0338219961428176463df11f6326      144 contrib/binary-all/Release
+ c8688a4761aec8f6dfbab8f3941f383fc5ee72aaf0bdaaa3c43aac81d8c42c84     3681 contrib/binary-amd64/Packages
+ 19f8dd5f1ee03c4ce44d79f31c4a9bb538e7b8324bf8db398cf395e3223affe9     1456 contrib/binary-amd64/Packages.xz
+ 13529bb1fecd706906a2a0a647b3046756075c6d7e9624234ca09430fa7f3f18      146 contrib/binary-amd64/Release
+ 392ced888341adbd716cc79cec50e81e1b0e6402bf80f66ef79c0e9cfcfaf5eb     2330 contrib/binary-arm64/Packages
+ e0d2c18d6618ed1d768f9bc0110729c1f92f1ae59371d76c55db8d68fc28869b     1100 contrib/binary-arm64/Packages.xz
+ d950e47907eea06f0058ad8ef2597da0e8b3ed8ab983dc2d844706d597f32d21      146 contrib/binary-arm64/Release
+ 9d42efbda0e66274011837cdff77038958a0e395aff8e70f7de4919c6b3839ba     1249 contrib/binary-armhf/Packages
+ bc29c09cd54856079b0818b155413b36ac9029b2e79c92e056095b8e5aa2f1dc      752 contrib/binary-armhf/Packages.xz
+ 74841a9c9cb715d25b50375552d3d3414ecc3b297c6f9e2a017fa5c640dd0177      146 contrib/binary-armhf/Release
+ 5fa601b164f4be1f8ca4da0775714cc72d33a1617598d6da92bf605db8ad260c     1245 contrib/binary-i386/Packages
+ 16ded2cc1f766575aa69ad280e3a91ee5ebfd348b8d8eae3ebcd5e0a9b328a52      752 contrib/binary-i386/Packages.xz
+ fa53b67781bf786171abfe4869ba82ddbbaf7b7655138c03c4f82b95be39f88e      145 contrib/binary-i386/Release
+ b215d402e6169c0e30bc0c2ba2c21ec62dd6f6ec0b5cc1aaacc619e9e9acc2f8     1719 contrib/binary-ppc64el/Packages
+ 2c164cb4c7ca80a7a81d287fa663a0455ca0028d1fd98d0e3adb7a6f4a17259e      880 contrib/binary-ppc64el/Packages.xz
+ cad3109ebc90451a5a34df4d754215addd97228d71f73b3182a550714b62301d      148 contrib/binary-ppc64el/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/debian-installer/binary-all/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 contrib/debian-installer/binary-all/Packages.xz
+ 1e37805147e48db675d630be22bbc49c5cfa0338219961428176463df11f6326      144 contrib/debian-installer/binary-all/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/debian-installer/binary-amd64/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 contrib/debian-installer/binary-amd64/Packages.xz
+ 13529bb1fecd706906a2a0a647b3046756075c6d7e9624234ca09430fa7f3f18      146 contrib/debian-installer/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/debian-installer/binary-arm64/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 contrib/debian-installer/binary-arm64/Packages.xz
+ d950e47907eea06f0058ad8ef2597da0e8b3ed8ab983dc2d844706d597f32d21      146 contrib/debian-installer/binary-arm64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/debian-installer/binary-armhf/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 contrib/debian-installer/binary-armhf/Packages.xz
+ 74841a9c9cb715d25b50375552d3d3414ecc3b297c6f9e2a017fa5c640dd0177      146 contrib/debian-installer/binary-armhf/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/debian-installer/binary-i386/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 contrib/debian-installer/binary-i386/Packages.xz
+ fa53b67781bf786171abfe4869ba82ddbbaf7b7655138c03c4f82b95be39f88e      145 contrib/debian-installer/binary-i386/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 contrib/debian-installer/binary-ppc64el/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 contrib/debian-installer/binary-ppc64el/Packages.xz
+ cad3109ebc90451a5a34df4d754215addd97228d71f73b3182a550714b62301d      148 contrib/debian-installer/binary-ppc64el/Release
+ d968906f26c787465e91ef99a7440f42f3e171978c8f273afbd00e726965c9c8     2068 contrib/i18n/Translation-en
+ aece6d7dd3e071ebad96569389000a75de512da47a3b608826072ff863ca17c7     1068 contrib/i18n/Translation-en.xz
+ eb95ff362f3dd9cc8aa44710e7779fe28c8a96d8daf7c8b17dad07b42c7ec4e6      147 contrib/source/Release
+ 504c323e5a0692a7b4cbd8bbdd62e35d94a5d027289407dd61c6de9130388e2e     2541 contrib/source/Sources
+ 0f81cc37fa97ed59626040685e0d95ca69f07457d0c8093a7b5f53039f77c345     1224 contrib/source/Sources.xz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-amd64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-amd64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-arm64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-arm64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-armhf
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-armhf.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-i386
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-i386.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-ppc64el
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-ppc64el.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-source
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-source.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-udeb-amd64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-udeb-amd64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-udeb-arm64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-udeb-arm64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-udeb-armhf
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-udeb-armhf.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-udeb-i386
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-udeb-i386.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 main/Contents-udeb-ppc64el
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 main/Contents-udeb-ppc64el.gz
+ b5bcdc18f1804be23896e507f0cfdacc203640e2b3be97826297ef2ca8f4b846   872335 main/binary-all/Packages
+ 56f71f813c79b29e7c9152c81da3829d3e1ad4e0ec9ae8a045ba76c87b73da92   139212 main/binary-all/Packages.xz
+ a3ecebb6d51c776059095634cce1eddafc990375c7e95a5b34f96a9c1eecda09      141 main/binary-all/Release
+ 902267c4d8213e4f3dde6265d6c154734eaaf94b4328e462182795e140e37bcb  2613957 main/binary-amd64/Packages
+ 8a5e3374784786cf3bc0bed665fa5de8aee5b3f7633bc168bed15d3c633e7e0d   389736 main/binary-amd64/Packages.xz
+ 05516a7e2e1f29b8f1686eb1e82c1d1142d1ab21c3398de3d3b3da977fcf60e6      143 main/binary-amd64/Release
+ 22bb40ecd878fe7949dd2f8e6ec72450d3d44a0aac456dff6cbeb8dfa8cdcd88  2619804 main/binary-arm64/Packages
+ 12b6c8301ec7e9a9f7b0dbd10862dc690bdb346a5fff825690488b07d7f5c626   388336 main/binary-arm64/Packages.xz
+ ccfc9e8ae8b9c3d9ed8db63f353b91bb8e9835488872da8d5de0d45bb515c52c      143 main/binary-arm64/Release
+ fb3239f0191ad7be922787227db283dd5a0a096890607b26cc08ec9bf73ebed7  2289754 main/binary-armhf/Packages
+ 884397c2e17fc8478e43b4986b0c138b2f9da383042583ac41393bf27748441e   360800 main/binary-armhf/Packages.xz
+ f16c4f08b5e4c792cf77793ada5d2be4fd15fb91046ab00172bee0cce47dd635      143 main/binary-armhf/Release
+ 5ada0e66c5d057dbb59ec2c98e6aaf781491f990a76f859d8d5020ee90361dfe  2479745 main/binary-i386/Packages
+ 40c24b2c22aa454e0161208bb77db2d6a9ae76cff4a484dcdd14babd5983eac4   376140 main/binary-i386/Packages.xz
+ b03fada162f1f8706db550d39eedf9b884435187971da77c379152a559918de4      142 main/binary-i386/Release
+ 1c90d036e30a0ab69528b9089ecc30961999d56d68758bbd683c2cc15d394229  2444283 main/binary-ppc64el/Packages
+ 788add5f154adf42bc9b89b0a62af36efa643da373824a7881b169b84f82208d   371404 main/binary-ppc64el/Packages.xz
+ b051ec8e8caaec022d645c939e049b83de5a3c28bddf9b17c2c752a3fc615566      145 main/binary-ppc64el/Release
+ d3c0cb797e19db7fdcfbf57adaf333118b719d3fa1f11c01ac73697975b9466a     1002 main/debian-installer/binary-all/Packages
+ e6d4ab75a3d55241fcf74bdc99220f61483fa7351c5a1c1542974812fdb23269      580 main/debian-installer/binary-all/Packages.xz
+ a3ecebb6d51c776059095634cce1eddafc990375c7e95a5b34f96a9c1eecda09      141 main/debian-installer/binary-all/Release
+ 96a2f255131d5e6b09451f91ec480226c40cab4eccf8d8fe643dea57f1efc9bf   685315 main/debian-installer/binary-amd64/Packages
+ 4bd7355a3ec13f4d4443c4c49c35ba72d12600d353c9a47bcb4c6fc7ecf23e62    55844 main/debian-installer/binary-amd64/Packages.xz
+ 05516a7e2e1f29b8f1686eb1e82c1d1142d1ab21c3398de3d3b3da977fcf60e6      143 main/debian-installer/binary-amd64/Release
+ 7e7f081a244ffcd7d5da05cc3f05f1409b90cbc656234e2432bdd2217bf6d963   668903 main/debian-installer/binary-arm64/Packages
+ a480bb50733e961f381f6826fa73630315f84a0b020406040c6c924ee36ccd6f    54604 main/debian-installer/binary-arm64/Packages.xz
+ ccfc9e8ae8b9c3d9ed8db63f353b91bb8e9835488872da8d5de0d45bb515c52c      143 main/debian-installer/binary-arm64/Release
+ ceb196540d81e79b414657107c93d614593d391eca3c82427cfd49dbbb57975a   331839 main/debian-installer/binary-armhf/Packages
+ ae4b62c23989403f6efc2d83c095382036078c6c0d071a12881823cc6eede7f0    31820 main/debian-installer/binary-armhf/Packages.xz
+ f16c4f08b5e4c792cf77793ada5d2be4fd15fb91046ab00172bee0cce47dd635      143 main/debian-installer/binary-armhf/Release
+ 8fef8da7b0025207015781e786823bf22b905a3b20eb6f009d6d967f0a4e97d7  1098655 main/debian-installer/binary-i386/Packages
+ 302d8e58330162d3a6755a76d6db1fd04cb60fc5bd2e9eedbbdda084953414a1    85632 main/debian-installer/binary-i386/Packages.xz
+ b03fada162f1f8706db550d39eedf9b884435187971da77c379152a559918de4      142 main/debian-installer/binary-i386/Release
+ 9577501b49a49a10fccf89c754d442449a05c69abd8348583168bbdb1e0cfa3a   349554 main/debian-installer/binary-ppc64el/Packages
+ 75e5f8696cd25b60e5074d2d9d313b43b14db2f423d503858d84dae93c02b7d8    32044 main/debian-installer/binary-ppc64el/Packages.xz
+ b051ec8e8caaec022d645c939e049b83de5a3c28bddf9b17c2c752a3fc615566      145 main/debian-installer/binary-ppc64el/Release
+ c3a19ef16b8d040f3bebd9544edabb67517045c21747c6312afbb09f51bb12f7  1764880 main/i18n/Translation-en
+ 6c3f47a3916e213e17290043ed197666af7f802bbf46e63110a8c0498c7b9219   244892 main/i18n/Translation-en.xz
+ aba3736ffd5e7f7c3c09102ad650ae6b8016286f1f8b03e3427bb1dce5f2d305      144 main/source/Release
+ 8a6676120f3111b7559e7c1f4bbab74b8062bb0e8efc33886b9cad12346ba0de  9135502 main/source/Sources
+ 19b5da1ea0ad9926d6921ad03bae8b1320d3e609ae78c327acf495d9c6d39cef   316392 main/source/Sources.xz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-amd64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-amd64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-arm64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-arm64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-armel
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-armel.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-armhf
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-armhf.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-i386
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-i386.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-mips64el
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-mips64el.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-mipsel
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-mipsel.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-ppc64el
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-ppc64el.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-s390x
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-s390x.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-source
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-source.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-udeb-amd64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-udeb-amd64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-udeb-arm64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-udeb-arm64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-udeb-armel
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-udeb-armel.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-udeb-armhf
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-udeb-armhf.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-udeb-i386
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-udeb-i386.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-udeb-mips64el
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-udeb-mips64el.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-udeb-mipsel
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-udeb-mipsel.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-udeb-ppc64el
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-udeb-ppc64el.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/Contents-udeb-s390x
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free-firmware/Contents-udeb-s390x.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/binary-all/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/binary-all/Packages.xz
+ 0ed9e45a0af768bc00e9afe2a85d8f6dc74bd8d75e162cfe5887e3841dbd715e      154 non-free-firmware/binary-all/Release
+ 757daf6f91a11e1ba2e7c29c1cfad110d4323106686f69a903ccb861f0d3fda6     2030 non-free-firmware/binary-amd64/Packages
+ 46b4882c04f6c9ec992afa60fff8236964beb4c8805f766f988a02dc99078c22      940 non-free-firmware/binary-amd64/Packages.xz
+ b3a24eae8ddcd6c59b2ebbe29ffb38e3562750acffe4563f2168417e56e76767      156 non-free-firmware/binary-amd64/Release
+ 80fa0686e1482aa39d168f2958e9bbd72974b03f855390cd0e00553a5c104b15      729 non-free-firmware/binary-arm64/Packages
+ 15818983d3701516780d9b08c2e5dcefbb75ae5ee66afefa57581c26e7ae9f32      508 non-free-firmware/binary-arm64/Packages.xz
+ 5c0ccf61b539810a8013af1217e6aa47eade25b392dde148aa6c68ca1769fb96      156 non-free-firmware/binary-arm64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/binary-armel/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/binary-armel/Packages.xz
+ 65627508ed751b50d7f1bd30456e09915111dc701cc0e151133407add07546b7      156 non-free-firmware/binary-armel/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/binary-armhf/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/binary-armhf/Packages.xz
+ abbe20cd31f2002f353881998a4b139317712a023b9fd3b1f3f2d7390da2de2f      156 non-free-firmware/binary-armhf/Release
+ bd211cf3671361ef906c918653a3d48f80d887bf2d3af01bda721564fcbe71be     1297 non-free-firmware/binary-i386/Packages
+ dae53fff8fc9d1c47f1edc22feb4c9f4d2a21203945a98eb2391b18e853d6e49      692 non-free-firmware/binary-i386/Packages.xz
+ 6e0835c3bfeaa5a267d0c76c8d6ffb1281a97ab512da91a41d4f0930a43a3a2c      155 non-free-firmware/binary-i386/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/binary-mips64el/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/binary-mips64el/Packages.xz
+ ab2faa46a33b83a804a8aca11f311802f9dadc25d77df93d45280758fbda5e64      159 non-free-firmware/binary-mips64el/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/binary-mipsel/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/binary-mipsel/Packages.xz
+ 4d43f9304a853261aeb1406321020cc167f777d9797145c97a31bc092b524c1f      157 non-free-firmware/binary-mipsel/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/binary-ppc64el/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/binary-ppc64el/Packages.xz
+ 72ee2e7b5e8bdac2db32d84e5dd7d2cb5e974697acbaf3e2260048bbbf65fa96      158 non-free-firmware/binary-ppc64el/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/binary-s390x/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/binary-s390x/Packages.xz
+ 93198c024177c3ffe9e7bda54ac8f034666c153b77632ece31da33f9ac5c1ac3      156 non-free-firmware/binary-s390x/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/debian-installer/binary-all/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/debian-installer/binary-all/Packages.xz
+ 0ed9e45a0af768bc00e9afe2a85d8f6dc74bd8d75e162cfe5887e3841dbd715e      154 non-free-firmware/debian-installer/binary-all/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/debian-installer/binary-amd64/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/debian-installer/binary-amd64/Packages.xz
+ b3a24eae8ddcd6c59b2ebbe29ffb38e3562750acffe4563f2168417e56e76767      156 non-free-firmware/debian-installer/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/debian-installer/binary-arm64/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/debian-installer/binary-arm64/Packages.xz
+ 5c0ccf61b539810a8013af1217e6aa47eade25b392dde148aa6c68ca1769fb96      156 non-free-firmware/debian-installer/binary-arm64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/debian-installer/binary-armel/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/debian-installer/binary-armel/Packages.xz
+ 65627508ed751b50d7f1bd30456e09915111dc701cc0e151133407add07546b7      156 non-free-firmware/debian-installer/binary-armel/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/debian-installer/binary-armhf/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/debian-installer/binary-armhf/Packages.xz
+ abbe20cd31f2002f353881998a4b139317712a023b9fd3b1f3f2d7390da2de2f      156 non-free-firmware/debian-installer/binary-armhf/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/debian-installer/binary-i386/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/debian-installer/binary-i386/Packages.xz
+ 6e0835c3bfeaa5a267d0c76c8d6ffb1281a97ab512da91a41d4f0930a43a3a2c      155 non-free-firmware/debian-installer/binary-i386/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/debian-installer/binary-mips64el/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/debian-installer/binary-mips64el/Packages.xz
+ ab2faa46a33b83a804a8aca11f311802f9dadc25d77df93d45280758fbda5e64      159 non-free-firmware/debian-installer/binary-mips64el/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/debian-installer/binary-mipsel/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/debian-installer/binary-mipsel/Packages.xz
+ 4d43f9304a853261aeb1406321020cc167f777d9797145c97a31bc092b524c1f      157 non-free-firmware/debian-installer/binary-mipsel/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/debian-installer/binary-ppc64el/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/debian-installer/binary-ppc64el/Packages.xz
+ 72ee2e7b5e8bdac2db32d84e5dd7d2cb5e974697acbaf3e2260048bbbf65fa96      158 non-free-firmware/debian-installer/binary-ppc64el/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free-firmware/debian-installer/binary-s390x/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free-firmware/debian-installer/binary-s390x/Packages.xz
+ 93198c024177c3ffe9e7bda54ac8f034666c153b77632ece31da33f9ac5c1ac3      156 non-free-firmware/debian-installer/binary-s390x/Release
+ b0e0127c344a84777fcd8f33ddeb7c1f2fb63af93fabb8ca7f2f542378929f01     1261 non-free-firmware/i18n/Translation-en
+ 49d30fdf063720bf8f3699849f44c7bac234d435da032685ca8bd15b9a85f621      648 non-free-firmware/i18n/Translation-en.xz
+ dd2a3788f36841afa8063bf20c131d187376fee46a9e926fbe282d4b0a575712      157 non-free-firmware/source/Release
+ 4db430bb51a83e5802c3d0e5bd3ad946b340521bd95e0b6badc0b73d7cb9d4d5     7599 non-free-firmware/source/Sources
+ 153a91a147f72519b02fcf5c93c2d569878935bb288573e5863f6ca15b0060a5     1988 non-free-firmware/source/Sources.xz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-amd64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-amd64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-arm64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-arm64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-armhf
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-armhf.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-i386
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-i386.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-ppc64el
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-ppc64el.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-source
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-source.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-udeb-amd64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-udeb-amd64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-udeb-arm64
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-udeb-arm64.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-udeb-armhf
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-udeb-armhf.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-udeb-i386
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-udeb-i386.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/Contents-udeb-ppc64el
+ f61f27bd17de546264aa58f40f3aafaac7021e0ef69c17f6b1b4cd7664a037ec       20 non-free/Contents-udeb-ppc64el.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/binary-all/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free/binary-all/Packages.xz
+ b16e86101ccb19de17e5dd3e41ddea1f81c67a08ecf5127343e25e76b4c26f5c      145 non-free/binary-all/Release
+ 8dd1f256a970e5193e48c0f98ac2ddc0d37ea22c8ffb5ddfe793703a43f4488e    38710 non-free/binary-amd64/Packages
+ d4fe39fb712c6c94a3abd470e72f1603d74885d6a4cc8c50dea676fe0ad0197f     6296 non-free/binary-amd64/Packages.xz
+ eb9fcff7514bfd20e951af52fb1a24be3915d285b4e68de628e3409b4c657432      147 non-free/binary-amd64/Release
+ 77dcd01fc869070b98a3fa5fff5d7ebcb6321be64aa1139cebdd15452feefd8d    36486 non-free/binary-arm64/Packages
+ c1e66449d14669229c89ee2fe7665a2b9d9bb4abb00e8486f0be0cfda36e2dbe     5956 non-free/binary-arm64/Packages.xz
+ cc053e1408e2cbedfd4ee39fb7572f007177902aa8c2a48aa920069e601a4780      147 non-free/binary-arm64/Release
+ 14a69d65b376705b6cae1adc1a93af5b3ef219222b57f41264e131b505336aed      602 non-free/binary-armhf/Packages
+ 3e5cf945e9c0f328b298658ca07e33fc6f480995bb6f0e6d3ace086a88ad1ee4      480 non-free/binary-armhf/Packages.xz
+ e131c48e45de3505188d4a725f3ec2ea5304e048d299087678c762e0b6d28da8      147 non-free/binary-armhf/Release
+ 066e3b9ea3e7405d601ba254ee98cabe2e97c28f7306575aa433b263226e5898    21308 non-free/binary-i386/Packages
+ 3c5d03ad709c51dd58386503f6852393c73c4ccf97ad17bace9293202737c341     3804 non-free/binary-i386/Packages.xz
+ c7fb41647146124d925c787699afd85c64e6b54d6955d8551ba39780cda2f3ae      146 non-free/binary-i386/Release
+ a587c1914781282048193c8a3f74f978578050bc2b1d16ad7a9eacbd33e7017d     2778 non-free/binary-ppc64el/Packages
+ 188542ee3577de752c176872191cafa0989f702fcddd4e4256305eefd082830c      884 non-free/binary-ppc64el/Packages.xz
+ 2bf798a7d62da0c515d54b194227aef4718ae488a0254433f6012c58c3ba9011      149 non-free/binary-ppc64el/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/debian-installer/binary-all/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free/debian-installer/binary-all/Packages.xz
+ b16e86101ccb19de17e5dd3e41ddea1f81c67a08ecf5127343e25e76b4c26f5c      145 non-free/debian-installer/binary-all/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/debian-installer/binary-amd64/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free/debian-installer/binary-amd64/Packages.xz
+ eb9fcff7514bfd20e951af52fb1a24be3915d285b4e68de628e3409b4c657432      147 non-free/debian-installer/binary-amd64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/debian-installer/binary-arm64/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free/debian-installer/binary-arm64/Packages.xz
+ cc053e1408e2cbedfd4ee39fb7572f007177902aa8c2a48aa920069e601a4780      147 non-free/debian-installer/binary-arm64/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/debian-installer/binary-armhf/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free/debian-installer/binary-armhf/Packages.xz
+ e131c48e45de3505188d4a725f3ec2ea5304e048d299087678c762e0b6d28da8      147 non-free/debian-installer/binary-armhf/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/debian-installer/binary-i386/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free/debian-installer/binary-i386/Packages.xz
+ c7fb41647146124d925c787699afd85c64e6b54d6955d8551ba39780cda2f3ae      146 non-free/debian-installer/binary-i386/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/debian-installer/binary-ppc64el/Packages
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free/debian-installer/binary-ppc64el/Packages.xz
+ 2bf798a7d62da0c515d54b194227aef4718ae488a0254433f6012c58c3ba9011      149 non-free/debian-installer/binary-ppc64el/Release
+ 071cdb59e0ab889e70076ed57a345fe8fad7e99cd9f585ea9c6b165e0d0560ab    23562 non-free/i18n/Translation-en
+ 524cc4c4acfea5a1baf84fe6d080ac160c13790ed7091beee83570a3c62168ba     5340 non-free/i18n/Translation-en.xz
+ b3bd0b50a3182060080e3e28ef40ed9869a2b4372581c0c25f087157959c5693      148 non-free/source/Release
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855        0 non-free/source/Sources
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275       32 non-free/source/Sources.xz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEE7VQTEqM/ESjxCxxsVEBHYru26FMFAmsYOOQACgkQVEBHYru2
+6FNn0g/7Bg0be15KbfH4R6AFkFJXC7kh67wQSrzLNVlLcjnsc+2gpJL31e25PYbc
++xf5dSzxWI3uxDM1XcKnL112v5GVoHfvlbu0Dea1XGui0/d+WX6aPADnc41maBQE
+euCMaJ4U/SVFSosL8xCGlCsCQSDptiZXPWCp+3Y52FpvQjG4lvfERjpzCEA5P8Rk
+KCJUSPEmYjyWQuEQZwXRGaf/jYJhaVuXUQ0GA6z+vhZVG03cX5haWk0M+lpYTpNB
+4AiEyUoIFwpd/HQ2PneFy4rFl6xXK65rZyRb3dkwPK/TaRF0dOSADd7W4Hdwkx4V
+Y8jzXTwlUUlJtoFPNJSNURsGvHWe1EfKR7+co5bEAhfribWo9TGzyQxmHXqnkkTf
+OwY2tfhY69FfGQP7jGRfTYNiHpbv/O6XO6KKL38H48JR8tCh/KZuMcR3GJ7RsNgF
+/rf018nJoaowUF3l7TT68ZYO/z9pMydr1ftGxCevvGRpIAyABLZw2vyvfDqHLTXB
+1rKq1QreKfp//byJYffcJc3FhDtdKYQItGmIAZTPjQmt2LKniaPSOmZFFnn2X29M
+3F8gL0kXTk97v3YSFZWKHQSOn2ar10g6afvBMd8FY8DTDS6dbV8PoTdg0I9frgpM
+/QoiPGgEvm/5IEWndzIHOsqEy6doHFbT0Qi8HjQNGJjxFbfyDfuJAjMEAQEIAB0W
+IQSwyrkmbow5KXmLPu695tK5IW7HqAUCaxg45AAKCRC95tK5IW7HqDXVD/0VxbLe
+cwZL8mwDUZRD27GMK0bBoaihr6ASlR2kshBETS/xP7Zk1uVyl8qt4uP7uB/m+z5l
+1kE651sdT326L+KuvySi7OTBMHaa5TpUqKP9u/NjbwzsWL25XqKDvk4v1bx3VoQM
+GUF2eoxRgImz/Le2W9L2K01UDzQuzdPS7aql/r9u1P6dJ90vDyLnfaDASUcEJxN8
+myNPYeoAm74Qd8bBZ1WoQPdSeQUtzBhowBrfp70emh0QyiaZmvJ6L0DfAOwyu+d+
+peCDagLWNNa2kPS7NPAmYsuD56oHNl07CfpA8MW+7RctliISIAaTAJoXScTqCKrM
+2ALjku7fWp95ggjWTpVn8cBimB7uZczU3AOdMuzkz1qD3P0Nw26r7broq/1W0OyX
+TAR3a+6MpyzGKvArnp/LDQ7jqNsQLFkOzSP4FGEJLnNbn5MyRTUAoqTWiNuY0Z9E
+wW84Yj77cWQaiXtOwkwuiq+yjpiolwzKwTcWJXhLUrkyVZwMYV3zhRy2jY+lDWfH
+x4cts55lh8CMkM3b4tGmyR6LzLpXiLy5RcqNsv1YWSboGExeISiblZfsEnaD0/Z6
+iqhNVQwe3ykz50hUh7O41PUiY6qnH+YLMrzY+Jpjo6idbt/Y2e3NXwt54/Q0S0EJ
+h+7M+HiJFXBuBX4ydPruvRB0CoChX0zHIqnBOw==
+=jXP6
+-----END PGP SIGNATURE-----

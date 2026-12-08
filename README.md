@@ -71,6 +71,53 @@ npm run dev
 | 系统设置 | `system_settings` | 系统参数 | 参数名称、参数值、参数说明 |
 | 数据清理 | `data_cleanup` | 清理任务 | 任务名称、清理类型、数据范围 |
 
+## 交班分段领取（断网后继续办理）
+
+工作台新增独立路由 **`/handover`**（左侧导航「交班分段领取」），把本次交班的 450 件对话来源
+组织成可领取的数据窗口，支持分段滚动领取、设备本地保留（上限 200 件）、按原号离线登记与
+联网回写、冲突跟进方判定和主管导出对账。实现落在：
+
+- 后端口径与状态机：`backend/app/handover_scenario.py`（确定性 450 件/两窗口数据）、
+  `backend/app/handover_store.py`（SQLite：轮次、分块确认、交付租赁、登记回写、迟到归档冲突）、
+  `backend/app/routers/handover.py`（`/api/handover/*`）。
+- 前端：`frontend/src/views/HandoverView.vue`、`frontend/src/api/handover.ts`、
+  `frontend/src/handover/device-db.ts`（IndexedDB 保留区 + 待回写 outbox + 领取断点）。
+- `backend/app/seed.py` 已把 `conversation_source` 种子扩充为 **450 条**确定性对话来源，
+  与交班件按序号一一对应（原号 `HB20261208-0001` … `HB20261208-0450`）。
+
+本次交班口径（`SHIFT_ID=JB-20261208`）：
+
+| 口径 | 数值 | 说明 |
+| --- | --- | --- |
+| 交班范围 | 450 件 | 中心总量始终 450，含未到设备的行 |
+| 设备保留上限 | 200 件/席位 | IndexedDB `items` 硬上限，超额行不得成为离线可办行 |
+| 前窗 `W-FRONT` | 0001–0200，200 件，紧急 15 件 | 8 个分块 × 25，恰好装满设备 |
+| 后窗 `W-BACK` | 0201–0450，250 件，紧急 15 件 | 10 个分块；超出 200 的 50 件留在中心 |
+| 联机轮次 | 一轮只绑一个窗口 | 同席位有未结束轮次时领取另一窗口返回 409 `ONE_WINDOW_PER_ROUND` |
+
+关键协议与业务规则：
+
+1. `POST /api/handover/rounds` 开轮（绑定唯一窗口）→ `GET /api/handover/windows/{wid}/chunks?round_id=&chunk_index=`
+   逐块取数 → 前端写入 IndexedDB 后 `POST /api/handover/ack` 逐块确认；**只有被持久化的原号**
+   才把件状态从 `center` 推进到 `delivered`，请求发出不等于整窗到达。
+2. 中断后凭轮次/断点从首个未确认块恢复（分块与确认均幂等）；页面刷新也能从 IndexedDB checkpoint 恢复。
+3. 首批分块落盘后即可在「现场席位办理台」输入交班原号登记；断网时登记进 IndexedDB outbox，
+   恢复联机（或点「立即回写」）后 `POST /api/handover/writeback` 回写交班清单。
+4. 资格判定：仍在中心 → `center`；已交付 → `seat:<席位>`（仅租赁席位可登记）；
+   现场已登记/中心归档后的下一步处置权在中心。
+5. 现场已登记后中心收到迟到归档（`POST /api/handover/items/{orig_no}/late-archive`），
+   或归档先于回写到达，回写都会把件置为 `conflict` 并给出 `follow_up_party=center`
+   （「需中心跟进」）；主管可在 `/conflicts/{orig_no}/resolve` 裁定以哪一方为准。
+6. `GET /api/handover/reconcile` 给主管对账：`center_total=export_rows=page_rows=450`、
+   每席位保留 ≤200、未到设备行 `offline_processable=false`；`GET /api/handover/export`
+   导出 450 行 CSV（含状态、资格方、交付席位、登记/归档时间、冲突与跟进方）。
+7. `POST /api/handover/reset` 可把演练口径重置为初始 450 件。
+
+真实浏览器核验（Playwright Chromium，46 项断言全过，含首行可见时间、分块传输时序、
+中断恢复、IndexedDB 保留范围、断网 outbox、冲突与 CSV 对账）见
+[`verify/artifacts/浏览器观察报告.md`](verify/artifacts/浏览器观察报告.md)，
+复现方式见 [`verify/README.md`](verify/README.md)。
+
 ## 约定
 
 - 全部模块共享`frontend/src/views/WorkbenchView.vue|tsx`和一套资源路由。

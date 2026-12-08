@@ -11,6 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.triage_feature import router as feature_router
 from app.config import settings
 from app.routers import ROUTERS
+from app.routers.handover import router as handover_router
 from app.store import store
 
 app = FastAPI(title="智能客服意图分类训练系统", version="1.0.0")
@@ -35,8 +36,9 @@ def overview() -> dict[str, object]:
     return store.overview()
 
 
-# 资源路由含 /api/{module}，必须放在 health / overview 之后注册，
-# 否则固定路径会被动态路径抢先匹配。
+# 交班分段领取路由含 /api/handover/... 固定前缀，必须先于通用 /api/{module}
+# 动态路由注册，否则 /api/handover/scope 会被当成 module=handover 的资源查询。
 app.include_router(feature_router)
+app.include_router(handover_router)
 for module in ROUTERS:
     app.include_router(module.router)

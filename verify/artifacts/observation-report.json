@@ -1,0 +1,365 @@
+{
+  "startedAt": "2026-12-08T18:04:50.306Z",
+  "checks": [
+    {
+      "name": "API 重置交班口径 450/2窗",
+      "ok": true,
+      "detail": "{\"ok\":true,\"message\":\"交班演练口径已重置：450 件、2 个窗口\",\"items\":450,\"windows\":2}"
+    },
+    {
+      "name": "对话源[cold] 渲染 450 行",
+      "ok": true,
+      "detail": "rows=450"
+    },
+    {
+      "name": "对话源[cold] 首行在 5s 内可见",
+      "ok": true,
+      "detail": "TTFV(performance.now)=1196ms wall=1213ms FCP=844ms"
+    },
+    {
+      "name": "对话源冷加载分页拉取 3 页（size=200：200+200+50）",
+      "ok": true,
+      "detail": "3 个请求"
+    },
+    {
+      "name": "对话源[warm] 渲染 450 行且首行可见",
+      "ok": true,
+      "detail": "TTFV=571ms FCP=232ms"
+    },
+    {
+      "name": "对话源热重载同样拉取 3 页",
+      "ok": true,
+      "detail": "新增 3 个请求"
+    },
+    {
+      "name": "打开交班页不预取任何窗口分块",
+      "ok": true,
+      "detail": "chunks=0"
+    },
+    {
+      "name": "初始只加载口径/明细/事件类接口",
+      "ok": true,
+      "detail": "scope,handover-items,events"
+    },
+    {
+      "name": "默认席位 SEAT-STORE-01",
+      "ok": true,
+      "detail": "SEAT-STORE-01"
+    },
+    {
+      "name": "中断时前 2 块已确认、第 3 块标记失败",
+      "ok": true,
+      "detail": "ho-chunk is-acked | ho-chunk is-acked | ho-chunk is-failed | ho-chunk is-pending"
+    },
+    {
+      "name": "服务端仅记录 2 个块确认（请求发出≠整窗到达）",
+      "ok": true,
+      "detail": "acked_chunks=2"
+    },
+    {
+      "name": "恢复后前窗 8 块全部确认",
+      "ok": true,
+      "detail": "8/8 acked"
+    },
+    {
+      "name": "IndexedDB 本地保留范围恰为前窗 0001–0200（200 件上限）",
+      "ok": true,
+      "detail": "count=200"
+    },
+    {
+      "name": "中断块 2 被重新请求续传（序列含重复 2）",
+      "ok": true,
+      "detail": "0,1,2,2,3,4,5,6,7"
+    },
+    {
+      "name": "0007 回写队列条目状态=已回写",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "按原号 0007 登记并回写成功，清单状态=现场已登记",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "中心收到迟到归档后，交班清单指出需中心跟进",
+      "ok": true,
+      "detail": " 需中心跟进 "
+    },
+    {
+      "name": "API 中 0007 conflict=1 且 follow_up_party=center",
+      "ok": true,
+      "detail": "state=conflict party=center"
+    },
+    {
+      "name": "主管核对：中心总量/导出/页面均为 450",
+      "ok": true,
+      "detail": "{\"t\":\"450\",\"e\":\"450\",\"p\":\"450\"}"
+    },
+    {
+      "name": "主管核对：已到设备 200 / 未到设备 250",
+      "ok": true,
+      "detail": "reached=200 not=250"
+    },
+    {
+      "name": "主管核对：离线闸门与额度不变量通过",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "主管冲突队列列出 0007 且需中心跟进",
+      "ok": true,
+      "detail": "HB20261208-0007需中心跟进现场席位 SEAT-STORE-01 已在 2026-12-08 18:04:58 按原号 HB20261208-0007 完成登记；中心于 2026-12-08 18:04:59 收到迟到归档（来源系统迟到归档推送（18:02 批次））。交班清单标记冲突：需中心跟进，核对迟到归"
+    },
+    {
+      "name": "导出 CSV 含表头 + 450 数据行",
+      "ok": true,
+      "detail": "lines=451"
+    },
+    {
+      "name": "CSV 表头含跟进方列",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "CSV 中 0007 为冲突待跟进且跟进方=中心",
+      "ok": true,
+      "detail": "HB20261208-0007,7,前窗,否,账户问题,热线电话,账户问题常规件：热线电话渠道第 7 号对话来源，等待门店坐席按原号办理,冲突待跟进,中心,SEAT-STORE-01,2026-12-08 18:04:55,已当场办结,浏览器实测：柜台核验身份后按原号登记,SEAT-STORE-01,2026-12-0"
+    },
+    {
+      "name": "领取后窗之前没有任何后窗分块传输",
+      "ok": true,
+      "detail": "before=0"
+    },
+    {
+      "name": "点击领取后窗后才发生 10 个后窗分块传输",
+      "ok": true,
+      "detail": "count=10 seq=0,1,2,3,4,5,6,7,8,9"
+    },
+    {
+      "name": "SEAT-01 保留区已满 200，后窗 250 件全部被额度挡在本地保留区外",
+      "ok": true,
+      "detail": " 设备保留额度已满，250 件分块已传输但未能写入本地保留区， 仍计中心总量，不得作为离线可办行；回传办结并释放槽位后可继续保留。 "
+    },
+    {
+      "name": "本机保留仍为 200/200（后窗未挤入）",
+      "ok": true,
+      "detail": "本地保留 200/200 件"
+    },
+    {
+      "name": "服务端 SEAT-01 确认保留仍为 200",
+      "ok": true,
+      "detail": "retained=200"
+    },
+    {
+      "name": "浏览器无未捕获页面错误（主动中断的资源报错除外）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "主动中断在浏览器留下了资源失败记录",
+      "ok": true,
+      "detail": "1 条"
+    },
+    {
+      "name": "新设备领后窗：IndexedDB 保留恰好 200 件（0201–0400）",
+      "ok": true,
+      "detail": "count=200 missing=0 leaked>0"
+    },
+    {
+      "name": "后窗超出上限的 50 件（0401–0450）被拦截并提示",
+      "ok": true,
+      "detail": " 设备保留额度已满，50 件分块已传输但未能写入本地保留区， 仍计中心总量，不得作为离线可办行；回传办结并释放槽位后可继续保留。 "
+    },
+    {
+      "name": "主管对账：两台席位共到设备 400，中心未到 50",
+      "ok": true,
+      "detail": "reached=400 not=50"
+    },
+    {
+      "name": "每席位保留均 ≤200",
+      "ok": true,
+      "detail": "[{\"seat_id\":\"SEAT-STORE-01\",\"retained\":200,\"cap\":200,\"cap_respected\":true},{\"seat_id\":\"SEAT-STORE-02\",\"retained\":200,\"cap\":200,\"cap_respected\":true}]"
+    },
+    {
+      "name": "对账 rows 中未到设备行无一标记 offline_processable",
+      "ok": true,
+      "detail": "bad=0"
+    },
+    {
+      "name": "0401/0450 仍在中心且不可离线办理",
+      "ok": true,
+      "detail": "[{\"orig_no\":\"HB20261208-0401\",\"on_device\":false,\"offline_processable\":false,\"state\":\"center\",\"follow_up_party\":null},{\"orig_no\":\"HB20261208-0450\",\"on_device\":false,\"offline_processable\":false,\"state\":\"center\",\"follow_up_party\":null}]"
+    },
+    {
+      "name": "断网登记进入 IndexedDB outbox（queued=1）且未发出回写请求",
+      "ok": true,
+      "detail": "outbox=1 writebackReqs=0"
+    },
+    {
+      "name": "恢复联机后 outbox 自动回写，0201 变为现场已登记（SEAT-STORE-02）",
+      "ok": true,
+      "detail": "state=field_registered seat=SEAT-STORE-02"
+    },
+    {
+      "name": "恢复后确实发出了 writeback 传输",
+      "ok": true,
+      "detail": "writeback=1"
+    },
+    {
+      "name": "第二上下文无页面错误",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "UI：同席位存在绑定前窗的未结束轮次时，领后窗被拒并提示一轮一窗",
+      "ok": true,
+      "detail": "一轮联机只够领取一个窗口：当前轮次 R-20261208180511-0982 已绑定「前窗」（0001–0200）。请先恢复完成或结束该轮，再为「后窗」开启新一轮联机。"
+    },
+    {
+      "name": "被拒后后窗卡不产生恢复按钮（没有后窗断点）",
+      "ok": true,
+      "detail": "resume buttons=0"
+    },
+    {
+      "name": "结束前窗轮次后 SEAT-03 无未结束轮次",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "轮次结束后可为该席位开启后窗新一轮联机",
+      "ok": true,
+      "detail": "status=201"
+    }
+  ],
+  "measurements": {
+    "conversation_cold": {
+      "wallMs": 1213,
+      "ttfvBrowserMs": 1196,
+      "fcp": 844,
+      "dcl": 753,
+      "load": 818,
+      "rows": 450,
+      "firstRowText": "对话来源 HB20261208-0001"
+    },
+    "conversation_warm": {
+      "ttfvBrowserMs": 571,
+      "fcp": 232,
+      "rows": 450
+    }
+  },
+  "network": {
+    "conversationColdRequests": [
+      {
+        "url": "/api/conversation_source?size=200&page=1",
+        "status": 200
+      },
+      {
+        "url": "/api/conversation_source?size=200&page=2",
+        "status": 200
+      },
+      {
+        "url": "/api/conversation_source?size=200&page=3",
+        "status": 200
+      }
+    ],
+    "handoverInitialKinds": [
+      "scope",
+      "handover-items",
+      "events"
+    ],
+    "frontChunkSequence": [
+      0,
+      1,
+      2,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "exportBytes": 98152,
+    "expectedAbortConsoleLogs": [
+      "Failed to load resource: net::ERR_FAILED"
+    ],
+    "reconcileAfterTwoSeats": {
+      "reached_device": 400,
+      "not_on_device": 50,
+      "per_seat": [
+        {
+          "seat_id": "SEAT-STORE-01",
+          "retained": 200,
+          "cap": 200,
+          "cap_respected": true
+        },
+        {
+          "seat_id": "SEAT-STORE-02",
+          "retained": 200,
+          "cap": 200,
+          "cap_respected": true
+        }
+      ]
+    },
+    "seat02BackChunkSequence": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "mainRecorder": {
+      "totalApi": 92,
+      "byKind": {
+        "other-api": 9,
+        "conversation-list": 6,
+        "scope": 23,
+        "handover-items": 4,
+        "events": 7,
+        "round": 2,
+        "window-chunk": 19,
+        "ack": 18,
+        "writeback": 1,
+        "reconcile": 2,
+        "export": 1
+      },
+      "failed": [
+        {
+          "url": "/api/handover/windows/W-FRONT/chunks?round_id=R-20261208180454-bc21&chunk_index=2",
+          "error": "net::ERR_FAILED"
+        }
+      ]
+    },
+    "seat02Recorder": {
+      "totalApi": 44,
+      "byKind": {
+        "other-api": 3,
+        "scope": 14,
+        "handover-items": 2,
+        "events": 3,
+        "round": 1,
+        "window-chunk": 10,
+        "ack": 10,
+        "writeback": 1
+      },
+      "failed": []
+    }
+  },
+  "artifacts": [
+    "01-conversation-450-rows.png",
+    "02-handover-initial.png",
+    "03-claim-interrupted.png",
+    "04-front-claimed-200.png",
+    "05-supervisor-conflict.png",
+    "06-back-window-transfer.png",
+    "07-seat02-back-cap-200.png",
+    "08-offline-queue.png",
+    "09-one-round-gate.png"
+  ],
+  "finishedAt": "2026-12-08T18:05:13.436Z"
+}
